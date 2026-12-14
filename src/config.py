@@ -15,5 +15,5 @@ CHUNK_SIZE = 1200      # characters
 CHUNK_OVERLAP = 200    # characters
 TOP_K = 5
 
-LLM_MODEL = "claude-sonnet-4-6"
-ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY")
+LLM_MODEL = "gemini-3.5-flash-lite"
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
